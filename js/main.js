@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const ctx = canvas.getContext('2d');
     wrapper.appendChild(canvas);
 
-    const colors = ['#ff4d12', '#ff7a3d', '#ece7dd', '#ff4d12'];
+    const colors = ['#ff5a1f', '#ff2e88', '#35e0e8', '#f2ede2', '#f5e642'];
 
     const spray = (x, y, color, radius, density, alphaCap) => {
       for (let i = 0; i < density; i++) {

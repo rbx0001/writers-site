@@ -406,7 +406,10 @@ ul{margin:0;padding:0;list-style:none;}
 .footer-icon{height:26px;width:26px;object-fit:cover;border:2px solid var(--bone);transform:rotate(-4deg);}
 .footer-ticker{font-family:var(--font-graff);font-size:.82rem;letter-spacing:.06em;color:#0b0b0c;background:var(--yellow);border:2px solid #0b0b0c;padding:2px 7px 0;transform:rotate(2deg);}
 .footer-disclaimer{display:block;font-family:var(--font-mono);font-size:.58rem;line-height:1.75;letter-spacing:.03em;color:var(--muted-2);max-width:640px;margin-bottom:26px;}
-.footer-bottom{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);border-top:1px dashed var(--line);padding-top:20px;}
+.footer-bottom{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);border-top:1px dashed var(--line);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;}
+.footer-legal-links{display:flex;flex-wrap:wrap;gap:14px;}
+.footer-legal-links a{color:var(--muted-2);transition:color .2s var(--ease);}
+.footer-legal-links a:hover{color:var(--yellow);}
 
 /* ---------- Toast ---------- */
 .copy-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:9999;opacity:0;

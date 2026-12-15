@@ -3,3 +3,4 @@
 wrangler.jsonc
 .gitignore
 *.bak
+wall-of-fame-backup-*

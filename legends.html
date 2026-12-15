@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legends — WRITERS ($WRTRS)</title>
+  <meta name="description" content="A tribute to the legendary graffiti writers who built the culture — TAKI 183, SEEN, COPE2, CAP, Dondi, Blade, Phase 2, Lee Quiñones, Lady Pink, Futura 2000, REVS, Banksy." />
+  <meta name="theme-color" content="#070706" />
+  <link rel="icon" type="image/jpeg" href="assets/writers-icon.jpg" />
+  <link rel="apple-touch-icon" href="assets/writers-icon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=IBM+Plex+Mono:wght@400;500;600&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <style>
+    .legends-wrap{padding:64px 0 40px;}
+    .legends-wrap .doc-inner{max-width:1080px;}
+    .legends-intro{color:var(--muted);font-size:.96rem;line-height:1.85;margin:0 0 34px;max-width:760px;}
+    .legends-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;}
+    .legend-card{position:relative;border:2px solid var(--line-2);background:var(--panel);padding:22px 22px 20px;transition:border-color .3s var(--ease),transform .3s var(--ease),background-color .3s var(--ease);}
+    .legend-card::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--yellow);transition:width .5s var(--ease);}
+    .legend-card:hover{border-color:var(--acid);transform:translateY(-3px);background-color:var(--panel-2);}
+    .legend-card:hover::after{width:100%;}
+    .legend-name{font-family:var(--font-display);font-weight:400;font-size:1.5rem;line-height:1;text-transform:uppercase;color:var(--bone);margin:0 0 6px;letter-spacing:.02em;text-shadow:2px 2px 0 rgba(255,46,136,.35),-2px -2px 0 rgba(53,224,232,.28);}
+    .legend-meta{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acid);margin-bottom:12px;}
+    .legend-bio{color:var(--muted);font-size:.86rem;line-height:1.7;margin:0;}
+    .legends-note{margin-top:34px;font-family:var(--font-mono);font-size:.6rem;line-height:1.75;letter-spacing:.03em;color:var(--muted-2);border-top:1px dashed var(--line-2);padding-top:18px;}
+    @media(max-width:640px){.legends-wrap{padding:44px 0 32px;}.legends-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 🌟 NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <img src="assets/writers-icon.jpg" alt="WRITERS" class="nav-logo-icon" />
+        <span class="nav-logo-text">WRITERS</span>
+        <span class="nav-logo-ticker">$WRTRS</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#token" class="nav-link">Token</a>
+        <a href="index.html#culture" class="nav-link">Culture</a>
+        <a href="legends.html" class="nav-link" aria-current="page" style="color:var(--bone)">Legends</a>
+        <a href="index.html#music" class="nav-link">Music</a>
+        <a href="index.html#roadmap" class="nav-link">Roadmap</a>
+        <a href="index.html#merch" class="nav-link">Merch</a>
+        <a href="index.html#community" class="nav-link">Community</a>
+        <a href="trench.html" class="nav-link trench-link">Trench Paper</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 👑 LEGENDS HEADER -->
+  <header class="trench-hero">
+    <div class="doc-inner">
+      <div class="header-badge">HALL OF LEGENDS</div>
+      <h1>Graffiti <span class="accent">Legends</span></h1>
+      <p class="subtitle">Writers who wrote the culture</p>
+      <div class="meta">
+        <span>From the Subway Era to the Streets</span>
+        <span class="sep">|</span>
+        <span>No Permission</span>
+        <span class="sep">|</span>
+        <span>Respect the Writers</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="legends-wrap">
+    <div class="doc-inner">
+      <p class="legends-intro">Before crypto, before the internet, before galleries figured out how to sell it — there were writers with a can and a name. These are some of the legends who turned tagging into a global art form and built the backbone of graffiti culture. <strong>$WRTRS</strong> is a tribute to that same spirit: no gatekeepers, no permission, writers stick together.</p>
+
+      <div class="legends-grid">
+        <article class="legend-card">
+          <h3 class="legend-name">TAKI 183</h3>
+          <div class="legend-meta">New York City · 1970s</div>
+          <p class="legend-bio">The name that started the tag craze. A Greek-American teenager from Washington Heights whose tag — Taki 183 and his street — spread across the city and into the New York Times in 1971, inspiring a generation to pick up markers and cans.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">SEEN</h3>
+          <div class="legend-meta">The Bronx · 1970s–present</div>
+          <p class="legend-bio">The "Godfather of Graffiti." Born in the Bronx, SEEN took whole subway cars to another level with wildstyle lettering and bold color, becoming one of the most recognized names in graffiti history. Still painting, still writing.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">COPE2</h3>
+          <div class="legend-meta">The Bronx · 1980s–present</div>
+          <p class="legend-bio">A Bronx king who came up bombing subway lines in the 80s and carried the culture onto walls, canvases and the street-art world. His layered Cope2 lettering is instantly recognizable worldwide.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">CAP</h3>
+          <div class="legend-meta">New York City · Subway Era</div>
+          <p class="legend-bio">Part of the first wave of New York subway-era writers, CAP proved that a short, bold tag repeated relentlessly could own a city. A pure "get your name up" legend from the era when the trains were the canvas.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">DONDI WHITE</h3>
+          <div class="legend-meta">Brooklyn · 1970s–80s</div>
+          <p class="legend-bio">Widely regarded as one of the greatest to ever touch a train. Dondi's whole-car pieces, soft fades and wild style lettering set the standard for what graffiti could be. His influence is still visible on every wall today.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">BLADE</h3>
+          <div class="legend-meta">The Bronx · 1970s–present</div>
+          <p class="legend-bio">The "King of Trains." BLADE painted thousands of subway cars with clean, confident lettering and iconic characters, becoming one of the most prolific writers of the subway era. A true workhorse of the culture.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">PHASE 2</h3>
+          <div class="legend-meta">The Bronx · 1970s</div>
+          <p class="legend-bio">A style innovator credited with helping pioneer bubble letters and the flowing letterforms that defined early New York graffiti. Phase 2 made writers think about style, not just placement.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">LEE QUIÑONES</h3>
+          <div class="legend-meta">New York City · 1970s–present</div>
+          <p class="legend-bio">Puerto Rican–American writer and artist who brought the subway to the gallery without leaving the streets behind. His whole-car pieces and canvases made him a bridge between graffiti and contemporary art, and he starred in the classic film <em>Wild Style</em>.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">LADY PINK</h3>
+          <div class="legend-meta">New York City · 1970s–present</div>
+          <p class="legend-bio">One of the most influential women in graffiti. Starting in the late 70s, Lady Pink painted subway trains alongside the kings of the era and pushed the culture into murals, canvases and public art around the world.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">FUTURA 2000</h3>
+          <div class="legend-meta">New York City · 1970s–present</div>
+          <p class="legend-bio">Lenny McGurr, known as Futura 2000, turned graffiti toward abstraction. His futuristic, minimalist lettering and whole-car works stood apart from the wildstyle pack and opened doors into galleries, design and music.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">REVS</h3>
+          <div class="legend-meta">New York City · 1990s</div>
+          <p class="legend-bio">An elusive NYC writer known for covering the city in steel door tags, roller pieces and thousands of REVS tags. His obsessive output and mystery made him a legend of the 90s street era.</p>
+        </article>
+
+        <article class="legend-card">
+          <h3 class="legend-name">BANKSY</h3>
+          <div class="legend-meta">Bristol / Worldwide · 1990s–present</div>
+          <p class="legend-bio">The anonymous master of stencil street art. Banksy's sharp social and political pieces turned walls into headlines around the globe, showing the world how far a spray can and an idea can travel.</p>
+        </article>
+      </div>
+
+      <p class="legends-note">This is a fan tribute to graffiti culture and not affiliated with, endorsed by, or sponsored by any artist listed. Names are used for identification and cultural reference. Graffiti is illegal in most places — respect the art, respect the writers, stay safe.</p>
+    </div>
+  </main>
+
+  <!-- 🦶 FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content" data-reveal>
+        <div class="footer-brand">
+          <span class="footer-logo"><img src="assets/writers-icon.jpg" alt="WRITERS" class="footer-icon" /> WRITERS</span>
+          <span class="footer-ticker">$WRTRS</span>
+        </div>
+        <div class="footer-links">
+          <span class="footer-paper-note">WRITERS — Moves in silence. Tag the chain. 🎨</span>
+          <span class="footer-disclaimer">
+            $WRTRS is a meme/community token. Not financial advice. Graffiti is illegal.
+            This website is for informational purposes only.
+          </span>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 WRITERS. Moves in silence.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

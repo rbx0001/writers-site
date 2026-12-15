@@ -17,13 +17,18 @@
     .legends-wrap .doc-inner{max-width:1080px;}
     .legends-intro{color:var(--muted);font-size:.96rem;line-height:1.85;margin:0 0 34px;max-width:760px;}
     .legends-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;}
-    .legend-card{position:relative;border:2px solid var(--line-2);background:var(--panel);padding:22px 22px 20px;transition:border-color .3s var(--ease),transform .3s var(--ease),background-color .3s var(--ease);}
-    .legend-card::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--yellow);transition:width .5s var(--ease);}
+    .legend-card{position:relative;border:2px solid var(--line-2);background:var(--panel);transition:border-color .3s var(--ease),transform .3s var(--ease),background-color .3s var(--ease);overflow:hidden;display:flex;flex-direction:column;}
+    .legend-card::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--yellow);transition:width .5s var(--ease);z-index:3;}
     .legend-card:hover{border-color:var(--acid);transform:translateY(-3px);background-color:var(--panel-2);}
     .legend-card:hover::after{width:100%;}
+    .legend-media{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:2px solid var(--line-2);background:#0b0b0c;}
+    .legend-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s var(--ease);}
+    .legend-card:hover .legend-media img{transform:scale(1.06);}
+    .legend-body{padding:20px 22px 18px;display:flex;flex-direction:column;flex:1;}
     .legend-name{font-family:var(--font-display);font-weight:400;font-size:1.5rem;line-height:1;text-transform:uppercase;color:var(--bone);margin:0 0 6px;letter-spacing:.02em;text-shadow:2px 2px 0 rgba(255,46,136,.35),-2px -2px 0 rgba(53,224,232,.28);}
     .legend-meta{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acid);margin-bottom:12px;}
     .legend-bio{color:var(--muted);font-size:.86rem;line-height:1.7;margin:0;}
+    .legend-credit{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);font-family:var(--font-mono);font-size:.5rem;letter-spacing:.03em;color:var(--muted-2);}
     .legends-note{margin-top:34px;font-family:var(--font-mono);font-size:.6rem;line-height:1.75;letter-spacing:.03em;color:var(--muted-2);border-top:1px dashed var(--line-2);padding-top:18px;}
     @media(max-width:640px){.legends-wrap{padding:44px 0 32px;}.legends-grid{grid-template-columns:1fr;}}
   </style>
@@ -77,79 +82,127 @@
 
       <div class="legends-grid">
         <article class="legend-card">
-          <h3 class="legend-name">TAKI 183</h3>
-          <div class="legend-meta">New York City · 1970s</div>
-          <p class="legend-bio">The name that started the tag craze. A Greek-American teenager from Washington Heights whose tag — Taki 183 and his street — spread across the city and into the New York Times in 1971, inspiring a generation to pick up markers and cans.</p>
+          <div class="legend-media"><img src="assets/legends/taki.jpg" alt="TAKI 183 graffiti legend" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">TAKI 183</h3>
+            <div class="legend-meta">New York City · 1970s</div>
+            <p class="legend-bio">The name that started the tag craze. A Greek-American teenager from Washington Heights whose tag — Taki 183 and his street — spread across the city and into the New York Times in 1971, inspiring a generation to pick up markers and cans.</p>
+            <div class="legend-credit">Photo: Matteo X / Wikimedia Commons · CC BY 2.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">SEEN</h3>
-          <div class="legend-meta">The Bronx · 1970s–present</div>
-          <p class="legend-bio">The "Godfather of Graffiti." Born in the Bronx, SEEN took whole subway cars to another level with wildstyle lettering and bold color, becoming one of the most recognized names in graffiti history. Still painting, still writing.</p>
+          <div class="legend-media"><img src="assets/legends/seen.jpg" alt="SEEN graffiti artwork" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">SEEN</h3>
+            <div class="legend-meta">The Bronx · 1970s–present</div>
+            <p class="legend-bio">The "Godfather of Graffiti." Born in the Bronx, SEEN took whole subway cars to another level with wildstyle lettering and bold color, becoming one of the most recognized names in graffiti history. Still painting, still writing.</p>
+            <div class="legend-credit">Photo: Jean-noël Lafargue / Wikimedia Commons · CC BY-SA 3.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">COPE2</h3>
-          <div class="legend-meta">The Bronx · 1980s–present</div>
-          <p class="legend-bio">A Bronx king who came up bombing subway lines in the 80s and carried the culture onto walls, canvases and the street-art world. His layered Cope2 lettering is instantly recognizable worldwide.</p>
+          <div class="legend-media"><img src="assets/legends/cope2.jpg" alt="COPE2 graffiti art" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">COPE2</h3>
+            <div class="legend-meta">The Bronx · 1980s–present</div>
+            <p class="legend-bio">A Bronx king who came up bombing subway lines in the 80s and carried the culture onto walls, canvases and the street-art world. His layered Cope2 lettering is instantly recognizable worldwide.</p>
+            <div class="legend-credit">Photo: Kidfly182 / Wikimedia Commons · CC BY-SA 4.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">CAP</h3>
-          <div class="legend-meta">New York City · Subway Era</div>
-          <p class="legend-bio">Part of the first wave of New York subway-era writers, CAP proved that a short, bold tag repeated relentlessly could own a city. A pure "get your name up" legend from the era when the trains were the canvas.</p>
+          <div class="legend-media"><img src="assets/legends/cap.svg" alt="CAP graffiti artwork" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">CAP</h3>
+            <div class="legend-meta">New York City · Subway Era</div>
+            <p class="legend-bio">Part of the first wave of New York subway-era writers, CAP proved that a short, bold tag repeated relentlessly could own a city. A pure "get your name up" legend from the era when the trains were the canvas.</p>
+            <div class="legend-credit">Original WRITERS artwork</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">DONDI WHITE</h3>
-          <div class="legend-meta">Brooklyn · 1970s–80s</div>
-          <p class="legend-bio">Widely regarded as one of the greatest to ever touch a train. Dondi's whole-car pieces, soft fades and wild style lettering set the standard for what graffiti could be. His influence is still visible on every wall today.</p>
+          <div class="legend-media"><img src="assets/legends/dondi.jpg" alt="Dondi White subway graffiti" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">DONDI WHITE</h3>
+            <div class="legend-meta">Brooklyn · 1970s–80s</div>
+            <p class="legend-bio">Widely regarded as one of the greatest to ever touch a train. Dondi's whole-car pieces, soft fades and wild style lettering set the standard for what graffiti could be. His influence is still visible on every wall today.</p>
+            <div class="legend-credit">Photo: JJ &amp; Special K / Wikimedia Commons · CC BY-SA 2.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">BLADE</h3>
-          <div class="legend-meta">The Bronx · 1970s–present</div>
-          <p class="legend-bio">The "King of Trains." BLADE painted thousands of subway cars with clean, confident lettering and iconic characters, becoming one of the most prolific writers of the subway era. A true workhorse of the culture.</p>
+          <div class="legend-media"><img src="assets/legends/blade.svg" alt="BLADE graffiti artwork" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">BLADE</h3>
+            <div class="legend-meta">The Bronx · 1970s–present</div>
+            <p class="legend-bio">The "King of Trains." BLADE painted thousands of subway cars with clean, confident lettering and iconic characters, becoming one of the most prolific writers of the subway era. A true workhorse of the culture.</p>
+            <div class="legend-credit">Original WRITERS artwork</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">PHASE 2</h3>
-          <div class="legend-meta">The Bronx · 1970s</div>
-          <p class="legend-bio">A style innovator credited with helping pioneer bubble letters and the flowing letterforms that defined early New York graffiti. Phase 2 made writers think about style, not just placement.</p>
+          <div class="legend-media"><img src="assets/legends/phase2.jpg" alt="Phase 2 graffiti piece" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">PHASE 2</h3>
+            <div class="legend-meta">The Bronx · 1970s</div>
+            <p class="legend-bio">A style innovator credited with helping pioneer bubble letters and the flowing letterforms that defined early New York graffiti. Phase 2 made writers think about style, not just placement.</p>
+            <div class="legend-credit">Photo: MikaV / Wikimedia Commons · CC BY-SA 3.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">LEE QUIÑONES</h3>
-          <div class="legend-meta">New York City · 1970s–present</div>
-          <p class="legend-bio">Puerto Rican–American writer and artist who brought the subway to the gallery without leaving the streets behind. His whole-car pieces and canvases made him a bridge between graffiti and contemporary art, and he starred in the classic film <em>Wild Style</em>.</p>
+          <div class="legend-media"><img src="assets/legends/lee.svg" alt="Lee Quiñones graffiti artwork" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">LEE QUIÑONES</h3>
+            <div class="legend-meta">New York City · 1970s–present</div>
+            <p class="legend-bio">Puerto Rican–American writer and artist who brought the subway to the gallery without leaving the streets behind. His whole-car pieces and canvases made him a bridge between graffiti and contemporary art, and he starred in the classic film <em>Wild Style</em>.</p>
+            <div class="legend-credit">Original WRITERS artwork</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">LADY PINK</h3>
-          <div class="legend-meta">New York City · 1970s–present</div>
-          <p class="legend-bio">One of the most influential women in graffiti. Starting in the late 70s, Lady Pink painted subway trains alongside the kings of the era and pushed the culture into murals, canvases and public art around the world.</p>
+          <div class="legend-media"><img src="assets/legends/ladypink.jpg" alt="Lady Pink graffiti artist" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">LADY PINK</h3>
+            <div class="legend-meta">New York City · 1970s–present</div>
+            <p class="legend-bio">One of the most influential women in graffiti. Starting in the late 70s, Lady Pink painted subway trains alongside the kings of the era and pushed the culture into murals, canvases and public art around the world.</p>
+            <div class="legend-credit">Photo: Moconnor271 / Wikimedia Commons · CC BY 4.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">FUTURA 2000</h3>
-          <div class="legend-meta">New York City · 1970s–present</div>
-          <p class="legend-bio">Lenny McGurr, known as Futura 2000, turned graffiti toward abstraction. His futuristic, minimalist lettering and whole-car works stood apart from the wildstyle pack and opened doors into galleries, design and music.</p>
+          <div class="legend-media"><img src="assets/legends/futura.jpg" alt="Futura 2000 graffiti artist" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">FUTURA 2000</h3>
+            <div class="legend-meta">New York City · 1970s–present</div>
+            <p class="legend-bio">Lenny McGurr, known as Futura 2000, turned graffiti toward abstraction. His futuristic, minimalist lettering and whole-car works stood apart from the wildstyle pack and opened doors into galleries, design and music.</p>
+            <div class="legend-credit">Photo: Richmond magazine / Wikimedia Commons · CC BY 3.0</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">REVS</h3>
-          <div class="legend-meta">New York City · 1990s</div>
-          <p class="legend-bio">An elusive NYC writer known for covering the city in steel door tags, roller pieces and thousands of REVS tags. His obsessive output and mystery made him a legend of the 90s street era.</p>
+          <div class="legend-media"><img src="assets/legends/revs.svg" alt="REVS graffiti artwork" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">REVS</h3>
+            <div class="legend-meta">New York City · 1990s</div>
+            <p class="legend-bio">An elusive NYC writer known for covering the city in steel door tags, roller pieces and thousands of REVS tags. His obsessive output and mystery made him a legend of the 90s street era.</p>
+            <div class="legend-credit">Original WRITERS artwork</div>
+          </div>
         </article>
 
         <article class="legend-card">
-          <h3 class="legend-name">BANKSY</h3>
-          <div class="legend-meta">Bristol / Worldwide · 1990s–present</div>
-          <p class="legend-bio">The anonymous master of stencil street art. Banksy's sharp social and political pieces turned walls into headlines around the globe, showing the world how far a spray can and an idea can travel.</p>
+          <div class="legend-media"><img src="assets/legends/banksy.jpg" alt="Banksy street art" loading="lazy" /></div>
+          <div class="legend-body">
+            <h3 class="legend-name">BANKSY</h3>
+            <div class="legend-meta">Bristol / Worldwide · 1990s–present</div>
+            <p class="legend-bio">The anonymous master of stencil street art. Banksy's sharp social and political pieces turned walls into headlines around the globe, showing the world how far a spray can and an idea can travel.</p>
+            <div class="legend-credit">Photo: Panicshouter / Wikimedia Commons · CC0</div>
+          </div>
         </article>
       </div>
 
-      <p class="legends-note">This is a fan tribute to graffiti culture and not affiliated with, endorsed by, or sponsored by any artist listed. Names are used for identification and cultural reference. Graffiti is illegal in most places — respect the art, respect the writers, stay safe.</p>
+      <p class="legends-note">This is a fan tribute to graffiti culture and not affiliated with, endorsed by, or sponsored by any artist listed. Names are used for identification and cultural reference. Photographs are used under their respective Creative Commons licenses via Wikimedia Commons; original artwork is by WRITERS. Graffiti is illegal in most places — respect the art, respect the writers, stay safe.</p>
     </div>
   </main>
 

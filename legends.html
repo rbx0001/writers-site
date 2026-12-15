@@ -23,6 +23,8 @@
     .legend-card:hover::after{width:100%;}
     .legend-media{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:2px solid var(--line-2);background:#0b0b0c;}
     .legend-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s var(--ease);}
+    .legend-media.portrait::before{content:"";position:absolute;inset:-14px;background:var(--bg) center/cover;filter:blur(16px) brightness(.55);}
+    .legend-media.portrait img{position:relative;z-index:1;object-fit:contain;}
     .legend-card:hover .legend-media img{transform:scale(1.06);}
     .legend-body{padding:20px 22px 18px;display:flex;flex-direction:column;flex:1;}
     .legend-name{font-family:var(--font-display);font-weight:400;font-size:1.5rem;line-height:1;text-transform:uppercase;color:var(--bone);margin:0 0 6px;letter-spacing:.02em;text-shadow:2px 2px 0 rgba(255,46,136,.35),-2px -2px 0 rgba(53,224,232,.28);}
@@ -242,7 +244,7 @@
         </article>
 
         <article class="legend-card">
-          <div class="legend-media"><img src="assets/legends/blek.jpg" alt="Blek le Rat street artist" loading="lazy" /></div>
+          <div class="legend-media portrait" style="--bg:url('assets/legends/blek.jpg')"><img src="assets/legends/blek.jpg" alt="Blek le Rat street artist" loading="lazy" /></div>
           <div class="legend-body">
             <h3 class="legend-name">BLEK LE RAT</h3>
             <div class="legend-meta">Paris, France · 1980s–present</div>
@@ -252,7 +254,7 @@
         </article>
 
         <article class="legend-card">
-          <div class="legend-media"><img src="assets/legends/missvan.jpg" alt="Miss Van street artist" loading="lazy" /></div>
+          <div class="legend-media portrait" style="--bg:url('assets/legends/missvan.jpg')"><img src="assets/legends/missvan.jpg" alt="Miss Van street artist" loading="lazy" /></div>
           <div class="legend-body">
             <h3 class="legend-name">MISS VAN</h3>
             <div class="legend-meta">Toulouse, France · 1990s–present</div>
@@ -272,7 +274,7 @@
         </article>
 
         <article class="legend-card">
-          <div class="legend-media"><img src="assets/legends/shepard.jpg" alt="Shepard Fairey street artist" loading="lazy" /></div>
+          <div class="legend-media portrait" style="--bg:url('assets/legends/shepard.jpg')"><img src="assets/legends/shepard.jpg" alt="Shepard Fairey street artist" loading="lazy" /></div>
           <div class="legend-body">
             <h3 class="legend-name">SHEPARD FAIREY</h3>
             <div class="legend-meta">Los Angeles, USA · 1990s–present</div>

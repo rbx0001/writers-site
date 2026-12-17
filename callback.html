@@ -19,31 +19,72 @@
     <div class="cb-logo"><img src="writers-logo.jpg" alt="WRITERS" /></div>
     <h1>Opening WRITERS…</h1>
     <p>If the app doesn't open automatically, tap the button below.</p>
-    <a href="writersapp://callback" class="cb-btn">Open in WRITERS</a>
+    <a id="openApp" href="https://writerswrtrs.com/callback" class="cb-btn">Open in WRITERS</a>
     <p class="cb-redirect">This window can be closed once the app opens.</p>
   </main>
 
   <script>
-    // Attempt to hand the callback straight back into the app via both the
-    // custom scheme (writersapp://callback) and the HTTPS App Link, preserving
-    // the full query string (Supabase PKCE ?code=...) so the exchange works.
+    // Hand the Supabase callback to the WRITERS Android app.
+    //
+    // The app only accepts the verified HTTPS App Link
+    // (https://writerswrtrs.com/callback). On Android we use an explicit
+    // intent:// URL so the handoff also works on installs that predate App
+    // Link verification, and we carry the PKCE ?code= through unchanged.
+    // The legacy writersapp:// scheme is kept only as a non-Android fallback.
     (function () {
-      var query = window.location.search; // e.g. ?code=...
-      var appUrl = 'writersapp://callback' + query;
+      var isAndroid = /Android/i.test(navigator.userAgent);
+      var query = window.location.search || '';
+      var hash = window.location.hash || '';
+      var button = document.getElementById('openApp');
+      var hint = document.getElementById('noApp');
 
-      function openApp() {
-        // Android custom-scheme deep link. If the app is installed and its
-        // intent-filter matches, this launches it with the PKCE code intact.
-        window.location.href = appUrl;
-        // Fallback safety: if the app is not installed, the 404/error page
-        // would show — so surface a hint instead.
-        setTimeout(function () {
-          var hint = document.getElementById('noApp');
-          if (hint) hint.style.display = 'block';
-        }, 2500);
+      // If the app is not installed, Chrome follows browser_fallback_url back
+      // here with ?noapp=1 so we don't loop and can show the install hint.
+      var fallbackUrl = new URL(window.location.href);
+      fallbackUrl.searchParams.set('noapp', '1');
+      var fallback = fallbackUrl.toString();
+      var autoDisabled = new URLSearchParams(query).get('noapp') === '1';
+
+      // Preserve implicit-flow fragments for the app as a query param too
+      // (app-side handler reads ?sh= when there is no #fragment).
+      var dataQuery = query;
+      if (hash && hash.length > 1) {
+        dataQuery += (dataQuery ? '&' : '?') +
+          'sh=' + encodeURIComponent(hash.substring(1));
       }
 
-      openApp();
+      var target;
+      if (isAndroid) {
+        target = 'intent://writerswrtrs.com/callback' + dataQuery +
+          '#Intent;scheme=https;package=com.writers.writers_app;' +
+          'S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
+      } else {
+        target = 'writersapp://callback' + query + hash;
+      }
+
+      if (button) button.setAttribute('href', target);
+
+      function showHint() {
+        if (hint) hint.style.display = 'block';
+      }
+
+      function openApp() {
+        window.location.href = target;
+        setTimeout(showHint, 2500);
+      }
+
+      if (button) {
+        button.addEventListener('click', function () {
+          setTimeout(showHint, 2500);
+        });
+      }
+
+      if (autoDisabled) {
+        showHint();
+        return;
+      }
+
+      setTimeout(openApp, 250);
     })();
   </script>
 
